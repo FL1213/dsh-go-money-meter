@@ -1,0 +1,69 @@
+{
+  "name": "dsh-go-money-meter",
+  "version": "0.1.0",
+  "description": "DeepSeek balance, current token prices and estimated spend for the dsh-go app — money only, no token statistics.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "dsh-go",
+    "deepseek-harness",
+    "deepseek",
+    "balance",
+    "pricing",
+    "cost"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "minApp": "1.0.9",
+    "title": { "zh": "余额 · 单价", "en": "Balance & price" },
+    "icon": "wallet",
+    "contributes": {
+      "composer.strip": [
+        { "id": "money-strip", "icon": "wallet", "panel": "money" }
+      ],
+      "panels": [
+        {
+          "id": "money",
+          "title": { "zh": "余额 · 单价", "en": "Balance & price" },
+          "icon": "wallet",
+          "placement": ["session.tab", "features", "chat.panel"]
+        },
+        {
+          "id": "prices",
+          "title": { "zh": "价目表", "en": "Price list" },
+          "icon": "table",
+          "placement": ["session.tab", "features"]
+        }
+      ],
+      "turn.note": [
+        { "id": "money-turn" }
+      ]
+    }
+  }
+}
