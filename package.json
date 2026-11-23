@@ -41,29 +41,63 @@
   "dshGo": {
     "v": 1,
     "minApp": "1.0.9",
-    "title": { "zh": "余额 · 单价", "en": "Balance & price" },
+    "title": {
+      "zh": "余额 · 单价",
+      "en": "Balance & price"
+    },
     "icon": "wallet",
     "contributes": {
       "composer.strip": [
-        { "id": "money-strip", "icon": "wallet", "panel": "money" }
+        {
+          "id": "money-strip",
+          "icon": "wallet",
+          "panel": "money"
+        }
       ],
       "panels": [
         {
           "id": "money",
-          "title": { "zh": "余额 · 单价", "en": "Balance & price" },
+          "title": {
+            "zh": "余额 · 单价",
+            "en": "Balance & price"
+          },
           "icon": "wallet",
-          "placement": ["session.tab", "features", "chat.panel"]
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
         },
         {
           "id": "prices",
-          "title": { "zh": "价目表", "en": "Price list" },
+          "title": {
+            "zh": "价目表",
+            "en": "Price list"
+          },
           "icon": "table",
-          "placement": ["session.tab", "features"]
+          "placement": [
+            "session.tab",
+            "features"
+          ]
         }
       ],
       "turn.note": [
-        { "id": "money-turn" }
+        {
+          "id": "money-turn"
+        }
       ]
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FL1213/dsh-go-money-meter.git"
+  },
+  "homepage": "https://github.com/FL1213/dsh-go-money-meter",
+  "bugs": {
+    "url": "https://github.com/FL1213/dsh-go-money-meter/issues"
+  },
+  "author": {
+    "name": "FL1213",
+    "url": "https://github.com/FL1213"
   }
 }
