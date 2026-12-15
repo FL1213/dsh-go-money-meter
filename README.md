@@ -57,7 +57,7 @@ dsh plugin --profile web add dsh-go-money-meter
 
 ## 兼容
 
-- dsh-go App ≥ 1.0.9，DSH 引擎 `0.2.1-rc.2` 到 `0.3.0` 之前；Node.js 22.19+
+- dsh-go App ≥ 1.0.9，DSH 引擎 `0.2.1-rc.2` 至 `0.2.x`，或 `0.3.0-alpha.1` 至 `0.4.0` 之前；Node.js 22.19+
 - 只在带 dsh-go 桥接的主机上出现原生界面；本机引擎自带桥接
 
 ## 卸载
@@ -106,7 +106,7 @@ Peak hours are Beijing-time weekdays 09:00–12:00 and 14:00–18:00 excluding C
 
 ## Compatibility
 
-dsh-go App ≥ 1.0.9; DSH engine from `0.2.1-rc.2` up to (not including) `0.3.0`; Node.js 22.19+. Native surfaces require the dsh-go bridge (included in the on-device engine).
+dsh-go App ≥ 1.0.9; DSH engine `0.2.1-rc.2` through `0.2.x`, or `0.3.0-alpha.1` up to (not including) `0.4.0`; Node.js 22.19+. Native surfaces require the dsh-go bridge (included in the on-device engine).
 
 ## License
 
